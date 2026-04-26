@@ -62,7 +62,7 @@ const Services = () => {
   }, [activeService]);
 
   return (
-    <section id="services" className="bg-black pb-24 pt-16">
+    <section id="services" className="bg-black pb-10 pt-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-16 text-center sm:mb-20">
           <motion.h2

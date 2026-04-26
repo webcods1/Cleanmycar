@@ -24,16 +24,16 @@ const Navbar = () => {
             {/* Center: Nav Links */}
             <div className="hidden md:flex justify-center">
               <div className="flex items-center space-x-8 text-xs sm:text-sm font-black uppercase tracking-widest text-white">
-                <a href="#" className="hover:text-lime-400 transition-colors">Home</a>
-                <a href="#" className="hover:text-lime-400 transition-colors">Services</a>
-                <a href="#" className="hover:text-lime-400 transition-colors">Booking</a>
+                <a href="#home" className="hover:text-lime-400 transition-colors">Home</a>
+                <a href="#services" className="hover:text-lime-400 transition-colors">Services</a>
+                <a href="#booking" className="hover:text-lime-400 transition-colors">Booking</a>
               </div>
             </div>
 
             {/* Right: Contact Button / Mobile Menu Toggle */}
             <div className="flex justify-end items-center space-x-4">
               <div className="hidden md:block">
-                <a href="#" className="px-6 py-2 rounded-full bg-lime-500 text-slate-950 hover:bg-lime-400 transition-all shadow-lg text-xs sm:text-sm font-black uppercase tracking-widest">Contact</a>
+                <a href="#booking" className="px-6 py-2 rounded-full bg-lime-500 text-slate-950 hover:bg-lime-400 transition-all shadow-lg text-xs sm:text-sm font-black uppercase tracking-widest">Contact</a>
               </div>
               <div className="md:hidden">
                 <button
@@ -96,13 +96,13 @@ const Navbar = () => {
               </div>
 
               <div className="space-y-4 text-3xl font-black uppercase tracking-wide text-white">
-                <a href="#" onClick={closeMenu} className="block border-b border-white/10 pb-4 hover:text-lime-400">Home</a>
-                <a href="#" onClick={closeMenu} className="block border-b border-white/10 pb-4 hover:text-lime-400">Services</a>
-                <a href="#" onClick={closeMenu} className="block border-b border-white/10 pb-4 hover:text-lime-400">Booking</a>
+                <a href="#home" onClick={closeMenu} className="block border-b border-white/10 pb-4 hover:text-lime-400">Home</a>
+                <a href="#services" onClick={closeMenu} className="block border-b border-white/10 pb-4 hover:text-lime-400">Services</a>
+                <a href="#booking" onClick={closeMenu} className="block border-b border-white/10 pb-4 hover:text-lime-400">Booking</a>
               </div>
 
               <a
-                href="#"
+                href="#booking"
                 onClick={closeMenu}
                 className="mt-auto flex h-14 items-center justify-center rounded-full bg-lime-500 text-lg font-black uppercase tracking-widest text-black shadow-lg"
               >
