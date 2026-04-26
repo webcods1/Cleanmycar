@@ -2,7 +2,7 @@ import { useEffect, useState, type MouseEvent } from 'react';
 
 const FloatingWhatsApp = () => {
   const [isMobileActive, setIsMobileActive] = useState(false);
-  const whatsappLink = 'https://wa.me/';
+  const whatsappLink = 'https://wa.me/918086711264';
 
   useEffect(() => {
     if (!isMobileActive) {
